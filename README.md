@@ -26,7 +26,11 @@ Streamlit web application for evaluation on new/held-out test data.
 
 https://github.com/valiant-terminator/2025ac05368_ml_assignment2
 
-## d. Models Used
+## d. Streamlit App URL:
+
+https://2025ac05368-ml-assignment2.streamlit.app/
+
+## e. Models Used
 
 All 5 models were trained on the same 80% training split and evaluated on the
 same 20% test split (`test_data.csv`).
